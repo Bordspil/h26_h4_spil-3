@@ -27,6 +27,11 @@ Vertu fyrstur að kveikja á öllum 12 perunum og komdu hestinum þínum fyrstum
 Kóðinn sem keyrir á ESP32 örtölvunni er vel útskýrður með athugasemdum (comments) og má finna hér:
 * [Skoða main.py kóðaskrá](main.py) *vantar*
 
+### QR-kóði fyrir síðunna í síma
+Skannaðu QR-kóðann til að opna reglurnar í síma:
+
+![QR-kóði fyrir síðunna í síma](QR_Code_1795793995.png)
+
 ---
 
 ## Myndefni
