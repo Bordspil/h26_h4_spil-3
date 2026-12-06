@@ -21,16 +21,16 @@ Vertu fyrstur að kveikja á öllum 12 perunum og komdu hestinum þínum fyrstum
 * **Miðjutakkinn:** Þegar takkinn í miðjunni fer að blikka þarftu að vera snöggur að ýta á hann, annars tefst hesturinn.
 * **Staðan:** Ljósin 12 í miðjunni sýna hversu langt þú ert kominn. Þegar 12. peran kviknar ertu kominn í mark og hefur unnið!
 
+### QR-kóði fyrir síðuna í síma
+Skannaðu QR-kóðann til að opna síðuna í síma:
+
+![QR-kóði fyrir síðuna í síma](QR_Code_1795793995.png)
+
 ---
 
 ## Kóði
 Kóðinn sem keyrir á ESP32 örtölvunni er vel útskýrður með athugasemdum (comments) og má finna hér:
 * [Skoða main.py kóðaskrá](main.py) *vantar*
-
-### QR-kóði fyrir síðunna í síma
-Skannaðu QR-kóðann til að opna reglurnar í síma:
-
-![QR-kóði fyrir síðunna í síma](QR_Code_1795793995.png)
 
 ---
 
