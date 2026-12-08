@@ -37,7 +37,7 @@ Kóðinn sem keyrir á ESP32 örtölvunni er vel útskýrður með athugasemdum 
 ## Myndefni
 
 ### Pappírsfrumgerð
-![Pappírsfrumgerð af spilinu](pappafrumgerð.jpg) *vantar*
+![Pappírsfrumgerð af spilinu](pappafrumgerð.jpg)
 
 ### Borðspilið
 ![Fullklárað borðspil](myndir/bordspil.jpg) *vantar*
