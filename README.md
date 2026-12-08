@@ -1,4 +1,4 @@
-# Hestakeppni (h26_h4_spil-3)
+# Hestakeppni
 
 ## Inngangur
 **Höfundar:** Egill Orri Ström Ólafsson og Ernir Þór Stefánsson
