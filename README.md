@@ -40,10 +40,10 @@ Kóðinn sem keyrir á ESP32 örtölvunni er vel útskýrður með athugasemdum 
 ![Pappírsfrumgerð af spilinu](pappafrumgerð.jpg)
 
 ### Borðspilið
-![Fullklárað borðspil](myndir/bordspil.jpg) *vantar*
+![Fullklárað borðspil](IMG_4908.jpeg)
 
 ### Rafeindabúnaður (ESP32 og tengingar)
-![Tengingar og ESP32 inní kassa](myndir/esp32_tengingar.jpg) *vantar*
+![Tengingar og ESP32 inní kassa](IMG_4907.jpeg)
 
 ---
 
