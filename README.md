@@ -49,7 +49,7 @@ Kóðinn sem keyrir á ESP32 örtölvunni er vel útskýrður með athugasemdum 
 
 ## Myndband af spilavirkni
 Hér má sjá stutt myndband sem sýnir hvernig spilið virkar í raun:
-* [myndband](https://github.com/user-attachments/assets/5d823b5f-7450-451c-aceb-6ae23b36db62)
+* ![Myndband](https://github.com/user-attachments/assets/5d823b5f-7450-451c-aceb-6ae23b36db62)
 
 
 
