@@ -30,7 +30,7 @@ Skannaðu QR-kóðann til að opna síðuna í síma:
 
 ## Kóði
 Kóðinn sem keyrir á ESP32 örtölvunni er vel útskýrður með athugasemdum (comments) og má finna hér:
-* [Skoða main.py kóðaskrá](main.py) *vantar*
+* [Skoða main.py kóðaskrá](main.py)
 
 ---
 
